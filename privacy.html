@@ -11,7 +11,7 @@
 <p><a href="index.html">← Sintesi</a></p>
 
 <h1>Privacy Policy</h1>
-<p class="data">Last updated: 8 October 2026</p>
+<p class="data">Last updated: 24 December 2026</p>
 
 <p>
   Sintesi records your voice, transcribes it and rewrites it in different
@@ -20,15 +20,27 @@
   what stays on the phone and what leaves it.
 </p>
 
-<h2>What never leaves your phone</h2>
+<h2>What we never receive</h2>
 <ul>
   <li>Your <strong>audio recordings</strong>.</li>
   <li>Your <strong>transcriptions</strong> and every text generated or edited.</li>
   <li>Your <strong>titles, tags</strong> and anything you type in the app.</li>
 </ul>
 <p>
-  There are no accounts, and this content is never uploaded anywhere. It lives in the app's private storage and disappears if
-  you uninstall Sintesi.
+  There are no accounts, and the app never sends this content to us or to anyone
+  else. It lives in the app's private storage and is removed from the phone if
+  you uninstall Sintesi. The one copy that can exist outside the phone is your
+  own Android backup — see below.
+</p>
+
+<h2 id="backup">Android backup</h2>
+<p>
+  If backup is turned on in your phone's settings, Android may save a copy of
+  the app's data — the text of your notes, titles, tags and settings — to
+  <strong>your own Google account</strong>, and restore it when you reinstall
+  the app or change phone. Audio recordings and models are excluded. This is a
+  feature of Android, managed by Google: we have no access to that copy. You
+  can turn it off, or delete the copy, from your phone's backup settings.
 </p>
 
 <h2>When the app uses the network</h2>
@@ -42,8 +54,17 @@
     <strong>To send a technical report when something goes wrong</strong> — see
     <a href="#error-reports">Error reports</a>.
   </li>
+  <li>
+    <strong>To check that the app is genuine</strong>, about once a month — see
+    <a href="#genuine">App authenticity check</a>.
+  </li>
+  <li>
+    <strong>For translation</strong>, to download languages and send Google
+    technical data about how its translation component works — see
+    <a href="#translation">Translation</a>.
+  </li>
 </ul>
-<p>Outside these three cases, the app works with no network at all.</p>
+<p>Recording, transcribing and rewriting work with no network at all.</p>
 
 <h2>Advertising</h2>
 <p>
@@ -71,10 +92,23 @@
   <a href="https://support.google.com/admob/answer/9012903">advertising partners</a>.
 </p>
 
+<h2 id="translation">Translation</h2>
+<p>
+  Notes are translated on your phone with <strong>Google ML Kit</strong>.
+  <strong>The text and its translation are not sent to Google.</strong> The
+  component does send Google technical data for diagnostics and usage
+  statistics: phone model and Android version, app name and version, an
+  identifier of the installation (not of the person), the languages chosen,
+  the size of the text, processing times and errors. See
+  <a href="https://developers.google.com/ml-kit/android-data-disclosure">what ML Kit collects</a>
+  and Google's <a href="https://policies.google.com/privacy">privacy policy</a>.
+</p>
+
 <h2>Usage analytics</h2>
 <p>
-  <strong>None.</strong> We do not know how often you open the app, or what you
-  do with it.
+  <strong>We collect none.</strong> We do not know how often you open the app,
+  or what you do with it. The Google components for ads and translation collect
+  the technical data described above.
 </p>
 
 <h2 id="error-reports">Error reports</h2>
@@ -115,6 +149,27 @@
   and are deleted automatically by Sentry after at most 90 days.
 </p>
 
+<h2 id="genuine">App authenticity check</h2>
+<p>
+  About once a month (sooner if the last check failed) the app asks <strong>Google Play Integrity</strong> to
+  confirm that this copy of Sintesi comes from Google Play and has not been
+  modified, and that it runs on a certified phone. To answer, Google processes
+  technical data about the app and the device, under its own
+  <a href="https://policies.google.com/privacy">privacy policy</a>.
+</p>
+<p>
+  Google's encrypted answer goes to our server (hosted by Cloudflare), together
+  with a random number that changes every time. The server has Google read it,
+  replies yes or no, and <strong>stores nothing that identifies you or your
+  phone</strong>. The IP address is used for up to a minute to limit repeated
+  requests. If an error report is sent later, it also says whether the check
+  passed.
+</p>
+<p>
+  The check never contains anything from your notes, and the app keeps working
+  whatever the result, even offline.
+</p>
+
 <h2>Permissions</h2>
 <ul>
   <li><strong>Microphone</strong> — to record. Only while recording.</li>
@@ -123,7 +178,7 @@
     <strong>Foreground service</strong> — to keep recording or processing when
     you leave the app, so Android does not interrupt the work.
   </li>
-  <li><strong>Network</strong> — for the two cases described above.</li>
+  <li><strong>Network</strong> — for the cases described above.</li>
 </ul>
 
 <h2>Keeping and deleting</h2>
